@@ -1,0 +1,11 @@
+<resources>
+    <style name="RoundedButton" parent="Widget.MaterialComponents.Button">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+        <item name="rippleColor">?attr/colorControlHighlight</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:backgroundTint">@null</item> <!-- Remove default tint -->
+    </style>
+</resources>

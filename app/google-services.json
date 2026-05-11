@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "496470953035",
+    "project_id": "electrokart-8ca21",
+    "storage_bucket": "electrokart-8ca21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496470953035:android:a140b8190065bc60ee11ce",
+        "android_client_info": {
+          "package_name": "com.example.electrokartapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR6LdDbRxRPNeu8VElR7Sw-Bj2kl_i9tw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
